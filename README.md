@@ -20,6 +20,3 @@ Add your keys in `.streamlit/secrets.toml` (see `secrets.toml.example`) and run 
 ## Tests
     python -m pytest
 
-## About
-Developed as part of an AI certification course, with AI-assisted enhancements.
-Base code: [course repository](https://github.com/shradha-khapra/ai-resume-ats).
