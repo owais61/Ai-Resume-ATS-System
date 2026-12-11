@@ -2,20 +2,24 @@
 
 Scores a resume against a job description and suggests improvements.
 
-**Credit:** based on a certification course project by the instructor:
-https://github.com/shradha-khapra/ai-resume-ats
+## Features
+- ATS score with a five-part breakdown
+- Job description matching using semantic similarity
+- AI bullet point rewriter
+- Analysis history and PDF reports
 
-## Changes in this version
-- Moved to a supported Groq model and fixed the JSON retry bug
-- Single-app Streamlit deployment (FastAPI backend still works)
-- New AI bullet rewriter
-- Fixed a syntax error that stopped analysis from running
-- Per-visitor auth client, HTML escaping in reports, secrets ignored by git
-- Location check wired in; removed marks for a grammar check that did not exist
-- Added tests
+## Tech Stack
+Python, Streamlit, FastAPI, spaCy, Sentence Transformers, Groq, Supabase
 
-## Run locally
+## Run Locally
     pip install -r requirements.txt pytest
-    cp secrets.toml.example .streamlit/secrets.toml   # create the folder, fill keys
     streamlit run frontend/streamlit_app.py
+
+Add your keys in `.streamlit/secrets.toml` (see `secrets.toml.example`) and run `supabase_setup.sql` in your Supabase project.
+
+## Tests
     python -m pytest
+
+## About
+Developed as part of an AI certification course, with AI-assisted enhancements.
+Base code: [course repository](https://github.com/shradha-khapra/ai-resume-ats).
